@@ -1,6 +1,6 @@
 APP_BRAND = "SWARM"
 APP_NAME = "SWARM"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.2.0"
 APP_EXPANSION = "Scalable Workspace & Application Runtime for Modules"
 APP_TAGLINE = "a modular desktop ecosystem"
 APP_REPO = "github.com/FreshLend/SWARM"
