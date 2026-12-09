@@ -1,5 +1,7 @@
 # SWARM [RU](README.md) | **EN**
 
+[Documentation](DOCUMENTATION.EN.md) | [Документация](DOCUMENTATION.md)
+
 **Scalable Workspace & Application Runtime for Modules**
 
 SWARM is a modular desktop application built with Python (PySide6), serving as a platform for developing and integrating independent modules. It allows you to build complex systems from isolated components that operate within a single unified interface.
@@ -12,6 +14,11 @@ Instead of monolithic code, you write an isolated module, drop it into the `modu
 *   **Event Bus:** Modules communicate with each other via `api.call()` and `api.event` without tight coupling.
 *   **Ready-to-use UI:** Built-in theme, responsive grid, localization (i18n), and a module manager.
 *   **Custom Icons:** Use built-in SVG icons or simply place an `icon.svg` file in the module folder.
+
+## Documentation
+
+- [English documentation](DOCUMENTATION.EN.md)
+- [Русская документация](DOCUMENTATION.md)
 
 ## Quick Start
 
